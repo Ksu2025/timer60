@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="refresh" content="0; URL=neon_timer.html" />
+  </head>
+  <body>
+    <p>Переход… <a href="neon_timer.html">neon_timer.html</a></p>
+  </body>
+</html>
